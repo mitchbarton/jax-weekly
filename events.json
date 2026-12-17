@@ -14,19 +14,6 @@
  },
  {
   "d": "2026-12-03",
-  "e": "2026-12-13",
-  "s": "19:30",
-  "n": "Hamilton",
-  "v": "Moran Theater, Jax Center for the Performing Arts",
-  "a": "jax",
-  "c": "theater",
-  "p": "Check listing",
-  "tier": "buy",
-  "note": "Final 10 days of the Jacksonville run. Matinees Dec 5 and 6.",
-  "u": "https://www.fscjartistseries.org/tickets/hamilton"
- },
- {
-  "d": "2026-12-03",
   "s": "",
   "n": "Season of Giving Toy Drive",
   "v": "The Block Jax",
@@ -34,7 +21,7 @@
   "c": "family",
   "p": "Free (bring a new toy)",
   "tier": "free",
-  "note": "Drop off new, unwrapped toys Dec 1 to 17 during open hours. Free domestic beer with a donation at designated events.",
+  "note": "Drop off new, unwrapped toys through Dec 18 during open hours. Free domestic beer with a donation at designated events.",
   "u": "https://www.theblockjax.com/public-events-2",
   "e": "2026-12-18"
  },
@@ -50,66 +37,6 @@
   "tier": "free",
   "note": "Sundays Dec 6, 13, 20, 27, 10 AM to 5 PM. Local makers and artists.",
   "u": "https://www.deckthechairs.org/christmas-market"
- },
- {
-  "d": "2026-12-10",
-  "s": "17:00",
-  "n": "Live music: Now We're Even",
-  "v": "The Block Jax",
-  "a": "jax",
-  "c": "music",
-  "p": "Check listing",
-  "tier": "plan",
-  "note": "5 to 8 PM.",
-  "u": "https://www.theblockjax.com/public-events-2"
- },
- {
-  "d": "2026-12-10",
-  "s": "17:00",
-  "n": "Pier Dance with John Miller and the Baystreet Band",
-  "v": "Seawalk Pavilion, Jax Beach",
-  "a": "beaches",
-  "c": "music",
-  "p": "Free",
-  "tier": "free",
-  "note": "5 to 8 PM.",
-  "u": "https://www.deckthechairs.org/arts-programming"
- },
- {
-  "d": "2026-12-10",
-  "s": "19:00",
-  "n": "Tommy Emmanuel: Living in the Light Tour",
-  "v": "Ponte Vedra Concert Hall",
-  "a": "pv",
-  "c": "music",
-  "p": "Check listing",
-  "tier": "plan",
-  "note": "Tonight. Venue graphic shows sold out or low tickets. With Trey Hensley.",
-  "u": "https://www.pvconcerthall.com/events/detail/tommy-emmanuel-1"
- },
- {
-  "d": "2026-12-10",
-  "s": "20:00",
-  "n": "Wayne Baker Brooks",
-  "v": "Blue Jay Listening Room, Jax Beach",
-  "a": "beaches",
-  "c": "music",
-  "p": "$35 (jax.events listing)",
-  "tier": "plan",
-  "note": "Tonight. 18+.",
-  "u": "https://www.bluejayjax.com/"
- },
- {
-  "d": "2026-12-10",
-  "s": "20:15",
-  "n": "NFL Primetime watch party: Vikings vs Patriots",
-  "v": "The Block Jax",
-  "a": "jax",
-  "c": "sports",
-  "p": "Check listing",
-  "tier": "plan",
-  "note": "Thursday night game on the 30-foot LED wall.",
-  "u": "https://www.theblockjax.com/public-events-2"
  },
  {
   "d": "2026-12-10",
@@ -145,108 +72,10 @@
   "v": "Jacksonville Zoo and Gardens",
   "a": "jax",
   "c": "family",
-  "p": "Check listing",
+  "p": "$30 online, $35 at gate",
   "tier": "buy",
-  "note": "Select dates through Jan 3. Check the zoo site for dates and times.",
+  "note": "6 to 10 PM on select nights, closed Dec 25. Zoo event page lists Dec 26 and 27. A third-party guide lists nightly Dec 16 to 24 and Dec 31 to Jan 3. Confirm your night in the ticket calendar.",
   "u": "https://www.jacksonvillezoo.org/zoolights"
- },
- {
-  "d": "2026-12-11",
-  "e": "2026-12-12",
-  "s": "15:00",
-  "n": "Beaches North Pole Express",
-  "v": "Beaches Museum History Park, Jax Beach",
-  "a": "beaches",
-  "c": "family",
-  "p": "Free for kids, $5 adults",
-  "tier": "buy",
-  "note": "Registration required. Fri 3 to 6 PM, Sat 10 AM to 2 PM.",
-  "u": "https://rallytakesthetrain.com/christmas-events/jacksonville-beach-fl"
- },
- {
-  "d": "2026-12-11",
-  "s": "18:00",
-  "n": "Deck the Chairs: student stage night",
-  "v": "Seawalk Pavilion, Jax Beach",
-  "a": "beaches",
-  "c": "festival",
-  "p": "Free",
-  "tier": "free",
-  "note": "Six student groups on stage Friday evening.",
-  "u": "https://www.deckthechairs.org/stage-schedule"
- },
- {
-  "d": "2026-12-11",
-  "s": "18:30",
-  "n": "Live music: Andria Shinn & The Loyal Souls",
-  "v": "The Block Jax",
-  "a": "jax",
-  "c": "music",
-  "p": "Check listing",
-  "tier": "plan",
-  "note": "6:30 to 9:30 PM.",
-  "u": "https://www.theblockjax.com/public-events-2"
- },
- {
-  "d": "2026-12-11",
-  "s": "19:00",
-  "n": "Icemen vs Florida Everblades (Ugly Sweater Night)",
-  "v": "VyStar Veterans Memorial Arena",
-  "a": "jax",
-  "c": "sports",
-  "p": "Check listing",
-  "tier": "plan",
-  "note": "Christmas Vacation themed ticket package with mug.",
-  "u": "https://www.jaxicemen.com/schedule"
- },
- {
-  "d": "2026-12-11",
-  "e": "2026-12-12",
-  "s": "19:30",
-  "n": "35th Annual Community Nutcracker",
-  "v": "Florida Theatre",
-  "a": "jax",
-  "c": "theater",
-  "p": "Check listing",
-  "tier": "plan",
-  "note": "Fri 7:30 PM, Sat 1 PM and 7:30 PM gala.",
-  "u": "https://www.floridatheatre.com/events/detail/the-35th-annual-community-nutcracker-1"
- },
- {
-  "d": "2026-12-11",
-  "s": "19:30",
-  "n": "Todd Barry: Extend All Courtesies",
-  "v": "WJCT Soundstage",
-  "a": "jax",
-  "c": "comedy",
-  "p": "Check listing",
-  "tier": "plan",
-  "note": "",
-  "u": "https://www.floridatheatre.com/events/detail/todd-barry-extend-all-courtesies-tour-2026"
- },
- {
-  "d": "2026-12-11",
-  "s": "20:00",
-  "n": "The Woods",
-  "v": "Blue Jay Listening Room, Jax Beach",
-  "a": "beaches",
-  "c": "music",
-  "p": "$35 (jax.events listing)",
-  "tier": "plan",
-  "note": "All ages.",
-  "u": "https://www.bluejayjax.com/"
- },
- {
-  "d": "2026-12-11",
-  "s": "",
-  "n": "New in theaters: Zero A.D. and George Michael: The Faith Tour",
-  "v": "Local theaters (check showtimes)",
-  "a": "jax",
-  "c": "movies",
-  "p": "Ticketed",
-  "tier": "plan",
-  "note": "Also limited: The Debut, Ink, Bunker, Killing Castro. Faith Tour is an IMAX concert film.",
-  "u": "https://www.boxofficemojo.com/calendar/2026-12-11/"
  },
  {
   "d": "2026-12-12",
@@ -260,78 +89,6 @@
   "tier": "free",
   "note": "Saturdays, 10 AM to 2 PM. Free yoga 9:30 AM.",
   "u": "https://visitjacksonville.com/events/beaches-green-market/"
- },
- {
-  "d": "2026-12-12",
-  "s": "10:00",
-  "n": "Wellness Series: Yoga Tour de Jax",
-  "v": "The Block Jax",
-  "a": "jax",
-  "c": "family",
-  "p": "$10 (jax.events listing)",
-  "tier": "plan",
-  "note": "Saturday morning yoga.",
-  "u": "https://www.theblockjax.com/public-events-2"
- },
- {
-  "d": "2026-12-12",
-  "s": "13:00",
-  "n": "Tuba Christmas",
-  "v": "Seawalk Pavilion, Jax Beach",
-  "a": "beaches",
-  "c": "music",
-  "p": "Free",
-  "tier": "free",
-  "note": "Nearly 200 tubas at 1 PM, then student dance showcase to about 9 PM.",
-  "u": "https://www.deckthechairs.org/arts-programming"
- },
- {
-  "d": "2026-12-12",
-  "s": "15:00",
-  "n": "Army vs Navy watch party",
-  "v": "The Block Jax",
-  "a": "jax",
-  "c": "sports",
-  "p": "Check listing",
-  "tier": "plan",
-  "note": "3 to 6:30 PM. 21+.",
-  "u": "https://www.theblockjax.com/public-events-2"
- },
- {
-  "d": "2026-12-12",
-  "s": "19:00",
-  "n": "Icemen vs Florida Everblades (Teddy Bear Toss)",
-  "v": "VyStar Veterans Memorial Arena",
-  "a": "jax",
-  "c": "sports",
-  "p": "Check listing",
-  "tier": "plan",
-  "note": "Bears thrown after the first goal, donated to local kids charities.",
-  "u": "https://www.jaxicemen.com/schedule"
- },
- {
-  "d": "2026-12-12",
-  "s": "19:30",
-  "n": "Jax Symphony: Holiday Brass, Organ & Percussion",
-  "v": "Jacoby Hall, Jax Center for the Performing Arts",
-  "a": "jax",
-  "c": "music",
-  "p": "Check listing",
-  "tier": "plan",
-  "note": "",
-  "u": "https://pac.jaxevents.com/"
- },
- {
-  "d": "2026-12-12",
-  "s": "20:00",
-  "n": "Shaun Cassidy: Unwrapped",
-  "v": "Ponte Vedra Concert Hall",
-  "a": "pv",
-  "c": "music",
-  "p": "$69 to $166",
-  "tier": "plan",
-  "note": "",
-  "u": "https://www.pvconcerthall.com/events/detail/shaun-cassidy-1"
  },
  {
   "d": "2026-12-13",
@@ -348,18 +105,6 @@
  },
  {
   "d": "2026-12-13",
-  "s": "10:00",
-  "n": "Breakfast with Santa",
-  "v": "The Block Jax",
-  "a": "jax",
-  "c": "family",
-  "p": "Free, registration required",
-  "tier": "buy",
-  "note": "Story times at 10:30 and 11:30 AM, 50 families each. Breakfast, craft, hot chocolate, photo with Santa. No walk-ups.",
-  "u": "https://www.eventbrite.com/e/breakfast-wsanta-presented-by-baptist-health-wolfson-childrens-hospital-tickets-2004775469396"
- },
- {
-  "d": "2026-12-13",
   "e": "2027-01-31",
   "s": "10:00",
   "n": "Neptune Beach Farmers Market",
@@ -372,124 +117,29 @@
   "u": "https://neptunebeachfarmersmarket.org/"
  },
  {
-  "d": "2026-12-13",
-  "s": "11:00",
-  "n": "Navy Band Southeast at Deck the Chairs",
-  "v": "Seawalk Pavilion, Jax Beach",
-  "a": "beaches",
-  "c": "music",
-  "p": "Free",
-  "tier": "free",
-  "note": "11 AM concert, then Cathedral Arts Project at 12:30 and kids craft shop 1 PM.",
-  "u": "https://www.deckthechairs.org/stage-schedule"
- },
- {
-  "d": "2026-12-13",
-  "s": "19:00",
-  "n": "Leslie Odom Jr.: The Christmas Tour",
-  "v": "Florida Theatre",
+  "d": "2026-12-17",
+  "s": "10:00",
+  "n": "The Littlest Book Club",
+  "v": "The Block Jax",
   "a": "jax",
-  "c": "music",
-  "p": "$73.50 to $148.50",
-  "tier": "buy",
-  "note": "",
-  "u": "https://www.floridatheatre.com/events/detail/leslie-odom-jr"
- },
- {
-  "d": "2026-12-13",
-  "s": "19:30",
-  "n": "The Fab Four",
-  "v": "Ponte Vedra Concert Hall",
-  "a": "pv",
-  "c": "music",
+  "c": "family",
   "p": "Check listing",
   "tier": "plan",
-  "note": "Venue graphic shows sold out or low tickets.",
-  "u": "https://www.pvconcerthall.com/events/detail/fab-four"
+  "note": "Runs Thu Dec 17 to Sun Dec 20, 10 AM start on Dec 17 (jax.events listing).",
+  "u": "https://www.theblockjax.com/public-events-2",
+  "e": "2026-12-20"
  },
  {
-  "d": "2026-12-14",
-  "s": "17:00",
-  "n": "Live music: The Dad Bodz",
+  "d": "2026-12-17",
+  "s": "12:00",
+  "n": "Live music: Mwiza",
   "v": "The Block Jax",
   "a": "jax",
   "c": "music",
   "p": "Check listing",
   "tier": "plan",
-  "note": "5 to 8 PM. Monday hours: only select food vendors are open.",
+  "note": "Noon to 2 PM.",
   "u": "https://www.theblockjax.com/public-events-2"
- },
- {
-  "d": "2026-12-14",
-  "s": "20:15",
-  "n": "Jaguars vs Steelers (Monday Night Football)",
-  "v": "EverBank Stadium",
-  "a": "jax",
-  "c": "sports",
-  "p": "Resale only for most seats",
-  "tier": "buy",
-  "note": "Prime-time home game.",
-  "u": "https://www.jaguars.com/schedule"
- },
- {
-  "d": "2026-12-14",
-  "s": "20:15",
-  "n": "Monday Night Football watch party: Steelers at Jaguars",
-  "v": "The Block Jax",
-  "a": "jax",
-  "c": "sports",
-  "p": "Free (VIP from $25)",
-  "tier": "free",
-  "note": "Watch the home game on the big screen.",
-  "u": "https://www.eventbrite.com/cc/jaguars-watch-parties-at-the-block-jax-4866007"
- },
- {
-  "d": "2026-12-15",
-  "s": "20:00",
-  "n": "Jodeci: 35th Anniversary Tour",
-  "v": "Florida Theatre",
-  "a": "jax",
-  "c": "music",
-  "p": "Check listing",
-  "tier": "plan",
-  "note": "",
-  "u": "https://www.floridatheatre.com/events/"
- },
- {
-  "d": "2026-12-16",
-  "s": "18:00",
-  "n": "Double feature movie night: The Grinch and Bad Santa",
-  "v": "The Block Jax",
-  "a": "jax",
-  "c": "movies",
-  "p": "Check listing",
-  "tier": "plan",
-  "note": "How the Grinch Stole Christmas at 6 PM, Bad Santa at 9 PM.",
-  "u": "https://www.theblockjax.com/public-events-2"
- },
- {
-  "d": "2026-12-16",
-  "s": "19:30",
-  "n": "Ugly Christmas Sweater Contest",
-  "v": "The Block Jax",
-  "a": "jax",
-  "c": "festival",
-  "p": "Check listing",
-  "tier": "plan",
-  "note": "7:30 to 11 PM.",
-  "u": "https://www.theblockjax.com/public-events-2"
- },
- {
-  "d": "2026-12-16",
-  "s": "20:00",
-  "n": "Christmas with the Currys",
-  "v": "Blue Jay Listening Room, Jax Beach",
-  "a": "beaches",
-  "c": "music",
-  "p": "$35 (jax.events listing)",
-  "tier": "plan",
-  "note": "18+.",
-  "u": "https://www.bluejayjax.com/"
  },
  {
   "d": "2026-12-17",
@@ -529,6 +179,18 @@
  },
  {
   "d": "2026-12-17",
+  "s": "17:00",
+  "n": "North Beaches Art Walk",
+  "v": "Beaches Town Center, Atlantic Beach",
+  "a": "beaches",
+  "c": "festival",
+  "p": "Free",
+  "tier": "free",
+  "note": "Thursday evening art walk, 5 to 9 PM (jax.events listing).",
+  "u": "https://jax.events/neighborhoods/beaches"
+ },
+ {
+  "d": "2026-12-17",
   "s": "19:00",
   "n": "Trans-Siberian Orchestra: The Ghosts of Christmas Eve",
   "v": "VyStar Veterans Memorial Arena",
@@ -536,7 +198,7 @@
   "c": "music",
   "p": "$59 to $230",
   "tier": "buy",
-  "note": "About 590 tickets left on one resale site (third-party count). Two weeks out.",
+  "note": "Tonight. Check the arena listing for remaining seats.",
   "u": "https://arena.jaxevents.com/"
  },
  {
@@ -602,6 +264,18 @@
  },
  {
   "d": "2026-12-18",
+  "s": "11:00",
+  "n": "Santa Stop and Photo Op",
+  "v": "Beaches Branch Library, Jax Beach",
+  "a": "beaches",
+  "c": "family",
+  "p": "Free",
+  "tier": "free",
+  "note": "11 AM to noon.",
+  "u": "https://jax.events/neighborhoods/beaches"
+ },
+ {
+  "d": "2026-12-18",
   "s": "12:00",
   "n": "Avengers: Doomsday and Dune: Part Three open",
   "v": "Local theaters (check showtimes)",
@@ -611,6 +285,55 @@
   "tier": "buy",
   "note": "Both open the same Friday. IMAX and prime-time shows sell first. Buy reserved seats a week ahead.",
   "u": "https://www.boxofficemojo.com/calendar/2026-12-11/"
+ },
+ {
+  "d": "2026-12-18",
+  "s": "12:00",
+  "n": "Live music: Evan Curtis",
+  "v": "The Block Jax",
+  "a": "jax",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "Noon to 2 PM.",
+  "u": "https://www.theblockjax.com/public-events-2"
+ },
+ {
+  "d": "2026-12-18",
+  "s": "16:00",
+  "n": "JAX Artist Walk on Ice",
+  "v": "Artist Walk Skatepark, Riverside",
+  "a": "jax",
+  "c": "festival",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "Fri and Sat, 4 to 10 PM on Fri (jax.events listing).",
+  "u": "https://jax.events/this-weekend",
+  "e": "2026-12-19"
+ },
+ {
+  "d": "2026-12-18",
+  "s": "17:00",
+  "n": "Green Room Market",
+  "v": "Green Room Brewing, Jax Beach",
+  "a": "beaches",
+  "c": "market",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "5 to 9 PM (jax.events listing).",
+  "u": "https://jax.events/neighborhoods/beaches"
+ },
+ {
+  "d": "2026-12-18",
+  "s": "18:00",
+  "n": "Deck the Chairs: Worship Night",
+  "v": "Seawalk Pavilion, Jax Beach",
+  "a": "beaches",
+  "c": "festival",
+  "p": "Free",
+  "tier": "free",
+  "note": "6 to 9 PM on the stage.",
+  "u": "https://www.deckthechairs.org/stage-schedule"
  },
  {
   "d": "2026-12-18",
@@ -638,7 +361,19 @@
  },
  {
   "d": "2026-12-18",
-  "e": "2026-12-19",
+  "s": "20:00",
+  "n": "CFP First Round watch party: Indiana vs BYU",
+  "v": "The Block Jax",
+  "a": "jax",
+  "c": "sports",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "Kickoff 8 PM, listing window 7:30 to 11:30 PM.",
+  "u": "https://www.theblockjax.com/public-events-2"
+ },
+ {
+  "d": "2026-12-18",
+  "e": "2026-12-20",
   "s": "20:00",
   "n": "First Coast Nutcracker with the Jax Symphony",
   "v": "Moran Theater",
@@ -646,7 +381,7 @@
   "c": "theater",
   "p": "From $63",
   "tier": "buy",
-  "note": "Fri Dec 18 at 8 PM, Sat Dec 19 at 2 PM per the venue calendar.",
+  "note": "Dec 18 to 20. Fri Dec 18 at 8 PM per the venue calendar. Check listing for Sat and Sun showtimes.",
   "u": "https://pac.jaxevents.com/"
  },
  {
@@ -660,6 +395,91 @@
   "tier": "plan",
   "note": "18+.",
   "u": "https://www.bluejayjax.com/"
+ },
+ {
+  "d": "2026-12-18",
+  "s": "",
+  "n": "The Florida Ballet presents The Nutcracker",
+  "v": "UNF Fine Arts Center",
+  "a": "jax",
+  "c": "theater",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "Dec 18 to 20. Check times (jax.events listing).",
+  "u": "https://jax.events/this-weekend",
+  "e": "2026-12-20"
+ },
+ {
+  "d": "2026-12-19",
+  "s": "10:00",
+  "n": "Holiday Sip and Shop",
+  "v": "Atlantic Beach Arts Market",
+  "a": "beaches",
+  "c": "market",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "10 AM to 5 PM (jax.events listing).",
+  "u": "https://jax.events/neighborhoods/beaches"
+ },
+ {
+  "d": "2026-12-19",
+  "s": "10:00",
+  "n": "Mayport Village Waterfront Market",
+  "v": "Mayport Village, Jacksonville",
+  "a": "beaches",
+  "c": "market",
+  "p": "Free",
+  "tier": "free",
+  "note": "Saturdays, 10 AM to 2 PM (jax.events listing).",
+  "u": "https://jax.events/neighborhoods/beaches"
+ },
+ {
+  "d": "2026-12-19",
+  "s": "10:00",
+  "n": "Wreaths Across America Day",
+  "v": "Beaches Memorial Park Cemetery",
+  "a": "beaches",
+  "c": "family",
+  "p": "Free",
+  "tier": "free",
+  "note": "10 AM to noon (jax.events listing).",
+  "u": "https://jax.events/neighborhoods/beaches"
+ },
+ {
+  "d": "2026-12-19",
+  "s": "12:00",
+  "n": "CFP First Round watch party: Iowa vs Tennessee",
+  "v": "The Block Jax",
+  "a": "jax",
+  "c": "sports",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "Noon kickoff.",
+  "u": "https://www.theblockjax.com/public-events-2"
+ },
+ {
+  "d": "2026-12-19",
+  "s": "13:30",
+  "n": "Deck the Chairs: student dance showcase",
+  "v": "Seawalk Pavilion, Jax Beach",
+  "a": "beaches",
+  "c": "festival",
+  "p": "Free",
+  "tier": "free",
+  "note": "Student dance groups on stage from 1:30 PM to about 9 PM.",
+  "u": "https://www.deckthechairs.org/stage-schedule"
+ },
+ {
+  "d": "2026-12-19",
+  "s": "15:30",
+  "n": "CFP First Round watch party: Boise State vs Texas",
+  "v": "The Block Jax",
+  "a": "jax",
+  "c": "sports",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "3:30 PM kickoff.",
+  "u": "https://www.theblockjax.com/public-events-2"
  },
  {
   "d": "2026-12-19",
@@ -676,14 +496,27 @@
  {
   "d": "2026-12-19",
   "s": "19:30",
+  "n": "CFP First Round watch party: Texas Tech vs Miami",
+  "v": "The Block Jax",
+  "a": "jax",
+  "c": "sports",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "7:30 PM kickoff.",
+  "u": "https://www.theblockjax.com/public-events-2"
+ },
+ {
+  "d": "2026-12-19",
+  "s": "19:30",
   "n": "Jax Symphony: Handel's Messiah",
   "v": "Jax Center for the Performing Arts",
   "a": "jax",
   "c": "music",
   "p": "Check listing",
   "tier": "plan",
-  "note": "",
-  "u": "https://pac.jaxevents.com/"
+  "note": "Dec 19 and 20 per the Jax Symphony site. Check listing for showtimes.",
+  "u": "https://pac.jaxevents.com/",
+  "e": "2026-12-20"
  },
  {
   "d": "2026-12-19",
@@ -720,6 +553,18 @@
   "tier": "buy",
   "note": "8 to 10 AM. Buffet, ornaments, photos. Refunds until 7 days before.",
   "u": "https://rallytakesthetrain.com/christmas-events/jacksonville-beach-fl"
+ },
+ {
+  "d": "2026-12-20",
+  "s": "10:30",
+  "n": "Greenlight Theatre: Santa Claus is Coming to Town",
+  "v": "Seawalk Pavilion, Jax Beach",
+  "a": "beaches",
+  "c": "family",
+  "p": "Free",
+  "tier": "free",
+  "note": "10:30 to 11:30 AM. Kids holiday craft shop 1 to 4 PM.",
+  "u": "https://www.deckthechairs.org/stage-schedule"
  },
  {
   "d": "2026-12-20",
@@ -766,7 +611,7 @@
   "c": "theater",
   "p": "Check listing",
   "tier": "plan",
-  "note": "",
+  "note": "Two showtimes listed. Check times.",
   "u": "https://www.floridatheatre.com/events/detail/charles-dickens-a-christmas-carol-2"
  },
  {
@@ -778,7 +623,7 @@
   "c": "family",
   "p": "Check listing",
   "tier": "plan",
-  "note": "",
+  "note": "Two showtimes listed. Check times.",
   "u": "https://www.floridatheatre.com/events/detail/cirque-musica-2"
  },
  {
@@ -812,10 +657,22 @@
   "v": "Florida Theatre",
   "a": "jax",
   "c": "family",
-  "p": "Check listing",
-  "tier": "plan",
+  "p": "Free (jax.events listing)",
+  "tier": "free",
   "note": "Milk and cookies, crafts, photos with Santa.",
   "u": "https://www.floridatheatre.com/events/detail/frozen-and-feeding-northeast-florida"
+ },
+ {
+  "d": "2026-12-23",
+  "s": "12:00",
+  "n": "Live music: Jordan Judith",
+  "v": "The Block Jax",
+  "a": "jax",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "Noon to 2 PM.",
+  "u": "https://www.theblockjax.com/public-events-2"
  },
  {
   "d": "2026-12-23",
@@ -838,7 +695,7 @@
   "c": "family",
   "p": "Check listing",
   "tier": "plan",
-  "note": "",
+  "note": "Two showtimes listed. Check times.",
   "u": "https://www.floridatheatre.com/events/detail/jen-kramers"
  },
  {
@@ -855,6 +712,18 @@
  },
  {
   "d": "2026-12-23",
+  "s": "20:00",
+  "n": "Daryl Hance",
+  "v": "Blue Jay Listening Room, Jax Beach",
+  "a": "beaches",
+  "c": "music",
+  "p": "$29.99 (jax.events listing)",
+  "tier": "plan",
+  "note": "18+.",
+  "u": "https://www.bluejayjax.com/"
+ },
+ {
+  "d": "2026-12-23",
   "s": "",
   "n": "The Angry Birds Movie 3 opens",
   "v": "Local theaters (check showtimes)",
@@ -864,6 +733,18 @@
   "tier": "plan",
   "note": "Family pick for the holiday week.",
   "u": "https://www.boxofficemojo.com/calendar/2026-12-11/"
+ },
+ {
+  "d": "2026-12-24",
+  "s": "17:00",
+  "n": "Christmas Eve service with Ocean City Church",
+  "v": "Seawalk Pavilion, Jax Beach",
+  "a": "beaches",
+  "c": "festival",
+  "p": "Free",
+  "tier": "free",
+  "note": "5 to 7 PM. No concessions.",
+  "u": "https://www.deckthechairs.org/stage-schedule"
  },
  {
   "d": "2026-12-25",
@@ -958,8 +839,20 @@
   "c": "comedy",
   "p": "Check listing",
   "tier": "plan",
-  "note": "",
+  "note": "18+. Two showtimes listed. Check times.",
   "u": "https://www.floridatheatre.com/events/detail/a-drag-queen-christmas"
+ },
+ {
+  "d": "2026-12-30",
+  "s": "11:30",
+  "n": "Gator Bowl watch party: Louisville vs Auburn",
+  "v": "The Block Jax",
+  "a": "jax",
+  "c": "sports",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "11:30 AM kickoff. Listing window 11 AM to 3 PM.",
+  "u": "https://www.theblockjax.com/public-events-2"
  },
  {
   "d": "2026-12-30",
@@ -969,8 +862,8 @@
   "a": "jax",
   "c": "sports",
   "p": "Check listing",
-  "tier": "plan",
-  "note": "Teams announced after the regular season.",
+  "tier": "buy",
+  "note": "Louisville vs Auburn, 11:30 AM, per the Gator Bowl site. Tickets through Ticketmaster.",
   "u": "https://www.taxslayergatorbowl.com/"
  },
  {
@@ -994,20 +887,44 @@
   "c": "music",
   "p": "$54 to $229",
   "tier": "buy",
-  "note": "",
+  "note": "Two showtimes listed. Check times.",
   "u": "https://www.floridatheatre.com/events/"
  },
  {
   "d": "2026-12-31",
-  "s": "11:00",
+  "s": "10:00",
   "n": "Noon Year's Eve",
   "v": "The Block Jax",
   "a": "jax",
   "c": "family",
   "p": "Check listing",
   "tier": "plan",
-  "note": "11 AM to 2 PM.",
+  "note": "10 AM to noon per the jax.events listing.",
   "u": "https://www.theblockjax.com/public-events-2"
+ },
+ {
+  "d": "2026-12-31",
+  "s": "12:00",
+  "n": "ReliaQuest Bowl watch party: Florida vs Nebraska",
+  "v": "The Block Jax",
+  "a": "jax",
+  "c": "sports",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "Noon kickoff.",
+  "u": "https://www.theblockjax.com/public-events-2"
+ },
+ {
+  "d": "2026-12-31",
+  "s": "14:00",
+  "n": "Bank of America New Year's Eve 5K Run/Walk",
+  "v": "VyStar Veterans Memorial Arena",
+  "a": "jax",
+  "c": "sports",
+  "p": "Registration",
+  "tier": "plan",
+  "note": "2 to 5 PM per the arena listing.",
+  "u": "https://arena.jaxevents.com/"
  },
  {
   "d": "2026-12-31",
@@ -1018,7 +935,7 @@
   "c": "theater",
   "p": "Check listing",
   "tier": "plan",
-  "note": "",
+  "note": "Two showtimes listed. Check times.",
   "u": "https://www.floridatheatre.com/events/detail/nutcracker-magical-christmas-ballet-3"
  },
  {
@@ -1070,6 +987,54 @@
   "u": "https://www.visitjacksonville.com/events/annual/new-years/"
  },
  {
+  "d": "2027-01-01",
+  "s": "09:00",
+  "n": "Polar Plunge",
+  "v": "Seawalk Pavilion, Jax Beach",
+  "a": "beaches",
+  "c": "festival",
+  "p": "Free",
+  "tier": "free",
+  "note": "Annual New Year's Day plunge, 9 AM. Date from last year's edition (VLSC listing), confirm before going.",
+  "u": "https://jaxbeachlifeguard.org/events"
+ },
+ {
+  "d": "2027-01-01",
+  "s": "16:00",
+  "n": "Peach Bowl watch party: Georgia",
+  "v": "The Block Jax",
+  "a": "jax",
+  "c": "sports",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "CFP quarterfinal, 4 PM. Opponent TBD per the listing.",
+  "u": "https://www.theblockjax.com/public-events-2"
+ },
+ {
+  "d": "2027-01-02",
+  "s": "20:00",
+  "n": "Jackson Alter (standing show)",
+  "v": "Blue Jay Listening Room, Jax Beach",
+  "a": "beaches",
+  "c": "music",
+  "p": "$15 (jax.events listing)",
+  "tier": "plan",
+  "note": "All ages.",
+  "u": "https://www.bluejayjax.com/"
+ },
+ {
+  "d": "2027-01-03",
+  "s": "20:00",
+  "n": "Goldpine",
+  "v": "Blue Jay Listening Room, Jax Beach",
+  "a": "beaches",
+  "c": "music",
+  "p": "$29.99 (jax.events listing)",
+  "tier": "plan",
+  "note": "Nashville Americana duo. 18+.",
+  "u": "https://www.bluejayjax.com/"
+ },
+ {
   "d": "2027-01-03",
   "s": "",
   "n": "Commanders vs Jags watch party",
@@ -1078,7 +1043,7 @@
   "c": "sports",
   "p": "Check listing",
   "tier": "plan",
-  "note": "Time TBA. 21+.",
+  "note": "Home game. Kickoff time not posted yet. 21+.",
   "u": "https://www.theblockjax.com/public-events-2"
  },
  {
@@ -1180,6 +1145,30 @@
  },
  {
   "d": "2027-01-09",
+  "s": "10:00",
+  "n": "Jax Beach Arts Market",
+  "v": "Seawalk Pavilion, Jax Beach",
+  "a": "beaches",
+  "c": "market",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "Saturday market, 10 AM to 4 PM, seven dates (jax.events listing).",
+  "u": "https://jax.events/venues/seawalk-pavilion"
+ },
+ {
+  "d": "2027-01-09",
+  "s": "19:00",
+  "n": "Icemen vs Orlando Solar Bears",
+  "v": "VyStar Veterans Memorial Arena",
+  "a": "jax",
+  "c": "sports",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "Puck drop 7 PM per the Icemen site.",
+  "u": "https://www.jaxicemen.com/schedule"
+ },
+ {
+  "d": "2027-01-09",
   "s": "20:00",
   "n": "Space Oddity: The David Bowie Experience",
   "v": "Florida Theatre",
@@ -1191,27 +1180,15 @@
   "u": "https://www.floridatheatre.com/events/detail/space-oddity"
  },
  {
-  "d": "2027-01-09",
-  "s": "",
-  "n": "Icemen vs Orlando Solar Bears",
-  "v": "VyStar Veterans Memorial Arena",
-  "a": "jax",
-  "c": "sports",
-  "p": "Check listing",
-  "tier": "plan",
-  "note": "Puck drop time not posted yet.",
-  "u": "https://www.jaxicemen.com/schedule"
- },
- {
   "d": "2027-01-10",
-  "s": "14:00",
+  "s": "15:00",
   "n": "Snow White and the Seven Dwarfs (ballet)",
   "v": "Moran Theater",
   "a": "jax",
   "c": "theater",
   "p": "From $72",
   "tier": "plan",
-  "note": "Showtime unconfirmed.",
+  "note": "3 PM per the Moran listing.",
   "u": "https://pac.jaxevents.com/"
  },
  {
@@ -1225,6 +1202,18 @@
   "tier": "plan",
   "note": "",
   "u": "https://www.pvconcerthall.com/events/detail/danny-gokey"
+ },
+ {
+  "d": "2027-01-10",
+  "s": "20:00",
+  "n": "Kevn Kinney",
+  "v": "Blue Jay Listening Room, Jax Beach",
+  "a": "beaches",
+  "c": "music",
+  "p": "$29.99 (jax.events listing)",
+  "tier": "plan",
+  "note": "18+.",
+  "u": "https://www.bluejayjax.com/"
  },
  {
   "d": "2027-01-10",
@@ -1251,6 +1240,18 @@
   "u": "https://www.floridatheatre.com/events/"
  },
  {
+  "d": "2027-01-11",
+  "s": "20:00",
+  "n": "Ari & Cecil Alexander Jazz Quartet",
+  "v": "Blue Jay Listening Room, Jax Beach",
+  "a": "beaches",
+  "c": "music",
+  "p": "$29.99 (jax.events listing)",
+  "tier": "plan",
+  "note": "18+.",
+  "u": "https://www.bluejayjax.com/"
+ },
+ {
   "d": "2027-01-12",
   "s": "19:30",
   "n": "Pink Martini",
@@ -1273,6 +1274,18 @@
   "tier": "plan",
   "note": "With Livingston Taylor.",
   "u": "https://www.pvconcerthall.com/events/detail/judy-collins-sweet-judy-blue-eyes-farewell"
+ },
+ {
+  "d": "2027-01-13",
+  "s": "20:00",
+  "n": "Lucy Clearwater",
+  "v": "Blue Jay Listening Room, Jax Beach",
+  "a": "beaches",
+  "c": "music",
+  "p": "$29.99 (jax.events listing)",
+  "tier": "plan",
+  "note": "18+.",
+  "u": "https://www.bluejayjax.com/"
  },
  {
   "d": "2027-01-14",
@@ -1301,6 +1314,18 @@
  {
   "d": "2027-01-14",
   "s": "19:30",
+  "n": "CFP Semifinal watch party: Orange Bowl",
+  "v": "The Block Jax",
+  "a": "jax",
+  "c": "sports",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "7:30 PM. Teams TBD.",
+  "u": "https://www.theblockjax.com/public-events-2"
+ },
+ {
+  "d": "2027-01-14",
+  "s": "19:30",
   "n": "Menopause the Musical",
   "v": "Moran Theater",
   "a": "jax",
@@ -1309,6 +1334,18 @@
   "tier": "plan",
   "note": "Showtime unconfirmed.",
   "u": "https://pac.jaxevents.com/"
+ },
+ {
+  "d": "2027-01-14",
+  "s": "20:00",
+  "n": "Jonathan Scales Fourchestra",
+  "v": "Blue Jay Listening Room, Jax Beach",
+  "a": "beaches",
+  "c": "music",
+  "p": "$39.99 (jax.events listing)",
+  "tier": "plan",
+  "note": "18+.",
+  "u": "https://www.bluejayjax.com/"
  },
  {
   "d": "2027-01-14",
@@ -1333,6 +1370,18 @@
   "tier": "plan",
   "note": "",
   "u": "https://arena.jaxevents.com/"
+ },
+ {
+  "d": "2027-01-15",
+  "s": "19:30",
+  "n": "CFP Semifinal watch party: Sugar Bowl",
+  "v": "The Block Jax",
+  "a": "jax",
+  "c": "sports",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "7:30 PM. Teams TBD.",
+  "u": "https://www.theblockjax.com/public-events-2"
  },
  {
   "d": "2027-01-15",
@@ -1372,6 +1421,18 @@
  },
  {
   "d": "2027-01-16",
+  "s": "19:00",
+  "n": "Icemen vs Atlanta Gladiators (Rex Night)",
+  "v": "VyStar Veterans Memorial Arena",
+  "a": "jax",
+  "c": "sports",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "Puck drop 7 PM.",
+  "u": "https://www.jaxicemen.com/schedule"
+ },
+ {
+  "d": "2027-01-16",
   "s": "20:00",
   "n": "The Best of Steve Martin & Martin Short",
   "v": "Moran Theater",
@@ -1408,6 +1469,30 @@
  },
  {
   "d": "2027-01-17",
+  "s": "15:00",
+  "n": "Don Giovanni",
+  "v": "Moran Theater",
+  "a": "jax",
+  "c": "theater",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "3 PM per the Moran listing.",
+  "u": "https://pac.jaxevents.com/"
+ },
+ {
+  "d": "2027-01-17",
+  "s": "16:00",
+  "n": "Cara's Bluegrass Birthday Bash",
+  "v": "Blue Jay Listening Room, Jax Beach",
+  "a": "beaches",
+  "c": "music",
+  "p": "$34.99 (jax.events listing)",
+  "tier": "plan",
+  "note": "Four bands, 4 PM start. 18+.",
+  "u": "https://www.bluejayjax.com/"
+ },
+ {
+  "d": "2027-01-17",
   "s": "20:00",
   "n": "Ricky Skaggs & Kentucky Thunder",
   "v": "Ponte Vedra Concert Hall",
@@ -1417,6 +1502,18 @@
   "tier": "plan",
   "note": "",
   "u": "https://www.pvconcerthall.com/events/detail/ricky-skaggs-kentucky-thunder-1"
+ },
+ {
+  "d": "2027-01-18",
+  "s": "19:00",
+  "n": "S.G. Goodman Presents: Visiting Hours",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "An evening of songs and stories.",
+  "u": "https://www.pvconcerthall.com/events"
  },
  {
   "d": "2027-01-19",
@@ -1431,6 +1528,114 @@
   "u": "https://www.floridatheatre.com/events/"
  },
  {
+  "d": "2027-01-21",
+  "s": "19:30",
+  "n": "Karla Bonoff",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.pvconcerthall.com/events"
+ },
+ {
+  "d": "2027-01-21",
+  "s": "20:00",
+  "n": "Will Overman & Kyle Keller",
+  "v": "Blue Jay Listening Room, Jax Beach",
+  "a": "beaches",
+  "c": "music",
+  "p": "$25 (jax.events listing)",
+  "tier": "plan",
+  "note": "18+.",
+  "u": "https://www.bluejayjax.com/"
+ },
+ {
+  "d": "2027-01-21",
+  "s": "20:00",
+  "n": "Winehoused",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
+ },
+ {
+  "d": "2027-01-22",
+  "s": "19:30",
+  "n": "The Sixties Show",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
+ },
+ {
+  "d": "2027-01-22",
+  "s": "20:00",
+  "n": "Jeff Coffin and Brad Goode",
+  "v": "Blue Jay Listening Room, Jax Beach",
+  "a": "beaches",
+  "c": "music",
+  "p": "$75 (jax.events listing)",
+  "tier": "plan",
+  "note": "18+.",
+  "u": "https://www.bluejayjax.com/"
+ },
+ {
+  "d": "2027-01-23",
+  "s": "19:00",
+  "n": "Gregory Porter",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "buy",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
+ },
+ {
+  "d": "2027-01-23",
+  "s": "19:00",
+  "n": "Icemen vs South Carolina (Star Wars Night)",
+  "v": "VyStar Veterans Memorial Arena",
+  "a": "jax",
+  "c": "sports",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "7 PM.",
+  "u": "https://www.jaxicemen.com/schedule"
+ },
+ {
+  "d": "2027-01-23",
+  "s": "20:00",
+  "n": "Sons of Cream",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.pvconcerthall.com/events"
+ },
+ {
+  "d": "2027-01-24",
+  "s": "15:00",
+  "n": "Icemen vs South Carolina (Publix Family Funday)",
+  "v": "VyStar Veterans Memorial Arena",
+  "a": "jax",
+  "c": "sports",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "3 PM.",
+  "u": "https://www.jaxicemen.com/schedule"
+ },
+ {
   "d": "2027-01-24",
   "s": "19:00",
   "n": "Micky Dolenz: 60 Years of The Monkees",
@@ -1441,6 +1646,54 @@
   "tier": "plan",
   "note": "",
   "u": "https://www.pvconcerthall.com/events/detail/micky-dolenz"
+ },
+ {
+  "d": "2027-01-24",
+  "s": "",
+  "n": "Step Afrika!",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "theater",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "Jan 24 and 25. Check times.",
+  "u": "https://www.floridatheatre.com/events/"
+ },
+ {
+  "d": "2027-01-25",
+  "s": "19:30",
+  "n": "CFP National Championship watch party",
+  "v": "The Block Jax",
+  "a": "jax",
+  "c": "sports",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "7:30 PM. Teams TBD.",
+  "u": "https://www.theblockjax.com/public-events-2"
+ },
+ {
+  "d": "2027-01-26",
+  "s": "19:30",
+  "n": "The Sound of Music",
+  "v": "Moran Theater",
+  "a": "jax",
+  "c": "theater",
+  "p": "From $44",
+  "tier": "buy",
+  "note": "Opens Jan 26, 7:30 PM, per the FSCJ Artist Series page. Multi-night run, check listing for dates.",
+  "u": "https://www.fscjartistseries.org/tickets/the-sound-of-music"
+ },
+ {
+  "d": "2027-01-28",
+  "s": "20:00",
+  "n": "Joe Pug",
+  "v": "Blue Jay Listening Room, Jax Beach",
+  "a": "beaches",
+  "c": "music",
+  "p": "$45 (jax.events listing)",
+  "tier": "plan",
+  "note": "18+.",
+  "u": "https://www.bluejayjax.com/"
  },
  {
   "d": "2027-01-29",
@@ -1480,15 +1733,39 @@
  },
  {
   "d": "2027-01-30",
-  "s": "14:00",
-  "n": "The Sound of Music",
-  "v": "Moran Theater",
+  "s": "19:00",
+  "n": "Icemen vs Savannah Ghost Pirates",
+  "v": "VyStar Veterans Memorial Arena",
   "a": "jax",
-  "c": "theater",
-  "p": "From $44",
+  "c": "sports",
+  "p": "Check listing",
   "tier": "plan",
-  "note": "One matinee, Sat Jan 30 at 2 PM per the venue calendar.",
-  "u": "https://pac.jaxevents.com/"
+  "note": "7 PM.",
+  "u": "https://www.jaxicemen.com/schedule"
+ },
+ {
+  "d": "2027-01-30",
+  "s": "19:30",
+  "n": "The Brit Pack: British Invasion & more",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.pvconcerthall.com/events"
+ },
+ {
+  "d": "2027-01-30",
+  "s": "20:00",
+  "n": "Tobacco Road",
+  "v": "Blue Jay Listening Room, Jax Beach",
+  "a": "beaches",
+  "c": "music",
+  "p": "$35 (jax.events listing)",
+  "tier": "plan",
+  "note": "18+.",
+  "u": "https://www.bluejayjax.com/"
  },
  {
   "d": "2027-01-31",
@@ -1501,6 +1778,42 @@
   "tier": "buy",
   "note": "Small room, seats go fast.",
   "u": "https://www.pvconcerthall.com/events/detail/samara-joy"
+ },
+ {
+  "d": "2027-02-02",
+  "s": "19:30",
+  "n": "Over the Rhine",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.pvconcerthall.com/events"
+ },
+ {
+  "d": "2027-02-03",
+  "s": "19:30",
+  "n": "Pirates of Penzance",
+  "v": "Moran Theater",
+  "a": "jax",
+  "c": "theater",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://pac.jaxevents.com/"
+ },
+ {
+  "d": "2027-02-03",
+  "s": "20:00",
+  "n": "Mark Schatz + Bryan McDowell Duo",
+  "v": "Blue Jay Listening Room, Jax Beach",
+  "a": "beaches",
+  "c": "music",
+  "p": "$39.99 (jax.events listing)",
+  "tier": "plan",
+  "note": "18+.",
+  "u": "https://www.bluejayjax.com/"
  },
  {
   "d": "2027-02-04",
@@ -1526,6 +1839,54 @@
   "tier": "plan",
   "note": "Feb 5 to 7. Expect road closures along A1A.",
   "u": "https://www.visitjacksonville.com/events/annual/"
+ },
+ {
+  "d": "2027-02-05",
+  "s": "18:30",
+  "n": "Live music: Post Sex Nachos",
+  "v": "The Block Jax",
+  "a": "jax",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "6:30 to 9:30 PM.",
+  "u": "https://www.theblockjax.com/public-events-2"
+ },
+ {
+  "d": "2027-02-05",
+  "s": "19:00",
+  "n": "Icemen vs Greenville Swamp Rabbits (Mascot Games)",
+  "v": "VyStar Veterans Memorial Arena",
+  "a": "jax",
+  "c": "sports",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "7 PM.",
+  "u": "https://www.jaxicemen.com/schedule"
+ },
+ {
+  "d": "2027-02-05",
+  "s": "20:00",
+  "n": "A1A",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
+ },
+ {
+  "d": "2027-02-05",
+  "s": "20:00",
+  "n": "Full Cord",
+  "v": "Blue Jay Listening Room, Jax Beach",
+  "a": "beaches",
+  "c": "music",
+  "p": "$29.99 (jax.events listing)",
+  "tier": "plan",
+  "note": "18+.",
+  "u": "https://www.bluejayjax.com/"
  },
  {
   "d": "2027-02-06",
@@ -1566,6 +1927,18 @@
  {
   "d": "2027-02-06",
   "s": "20:00",
+  "n": "Chicago Farmer",
+  "v": "Blue Jay Listening Room, Jax Beach",
+  "a": "beaches",
+  "c": "music",
+  "p": "$40 (jax.events listing)",
+  "tier": "plan",
+  "note": "Night 1 of 2, Feb 6 and 7. 18+.",
+  "u": "https://www.bluejayjax.com/"
+ },
+ {
+  "d": "2027-02-06",
+  "s": "20:00",
   "n": "Legends of Laughter: Bruce Bruce, Lavell Crawford, Adele Givens, Sheryl Underwood",
   "v": "Moran Theater",
   "a": "jax",
@@ -1588,6 +1961,54 @@
   "u": "https://www.pvconcerthall.com/events/detail/the-wood-brothers-1"
  },
  {
+  "d": "2027-02-08",
+  "s": "19:30",
+  "n": "The Dirty Dozen Brass Band",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.pvconcerthall.com/events"
+ },
+ {
+  "d": "2027-02-09",
+  "s": "19:00",
+  "n": "Lyle Lovett and Hayes Carll",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "buy",
+  "note": "Small room, seats go fast.",
+  "u": "https://www.pvconcerthall.com/events"
+ },
+ {
+  "d": "2027-02-10",
+  "s": "20:00",
+  "n": "April Wine",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
+ },
+ {
+  "d": "2027-02-11",
+  "s": "19:30",
+  "n": "Night Ranger",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.pvconcerthall.com/events"
+ },
+ {
   "d": "2027-02-12",
   "e": "2027-02-13",
   "s": "19:00",
@@ -1599,6 +2020,30 @@
   "tier": "buy",
   "note": "Film with live symphony, two nights.",
   "u": "https://pac.jaxevents.com/"
+ },
+ {
+  "d": "2027-02-12",
+  "s": "19:30",
+  "n": "Rumours: The Ultimate Fleetwood Mac Tribute Show",
+  "v": "Jax Center for the Performing Arts",
+  "a": "jax",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "Two dates.",
+  "u": "https://pac.jaxevents.com/"
+ },
+ {
+  "d": "2027-02-12",
+  "s": "20:00",
+  "n": "Orchestra Noir: The Culture 2000 Tour II",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
  },
  {
   "d": "2027-02-13",
@@ -1613,8 +2058,19 @@
   "u": "https://www.theblockjax.com/public-events-2"
  },
  {
-  "d": "2027-02-17",
-  "e": "2027-02-19",
+  "d": "2027-02-13",
+  "s": "19:30",
+  "n": "MJ Live",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
+ },
+ {
+  "d": "2027-02-16",
   "s": "19:30",
   "n": "The Wiz",
   "v": "Moran Theater",
@@ -1622,8 +2078,68 @@
   "c": "theater",
   "p": "From $72",
   "tier": "plan",
-  "note": "Venue lists Wed Feb 17 and Fri Feb 19 at 7:30 PM. Check listing for other dates.",
-  "u": "https://pac.jaxevents.com/"
+  "note": "Moran listing shows six dates starting Feb 16. Check listing for showtimes.",
+  "u": "https://www.fscjartistseries.org/tickets/the-wiz"
+ },
+ {
+  "d": "2027-02-17",
+  "s": "19:30",
+  "n": "Amy Grant",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "buy",
+  "note": "Small room, seats go fast.",
+  "u": "https://www.pvconcerthall.com/events"
+ },
+ {
+  "d": "2027-02-17",
+  "s": "19:30",
+  "n": "Stayin' Alive",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
+ },
+ {
+  "d": "2027-02-18",
+  "s": "19:30",
+  "n": "The Robert Cray Band",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.pvconcerthall.com/events"
+ },
+ {
+  "d": "2027-02-18",
+  "s": "20:00",
+  "n": "RuPaul's Drag Race",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "comedy",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
+ },
+ {
+  "d": "2027-02-19",
+  "s": "19:30",
+  "n": "Napoleon Dynamite LIVE!",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "comedy",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
  },
  {
   "d": "2027-02-20",
@@ -1651,6 +2167,30 @@
   "u": "https://www.theamp.com/events/detail/roger-waters-presents-legacy"
  },
  {
+  "d": "2027-02-20",
+  "s": "19:45",
+  "n": "Pepper",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.pvconcerthall.com/events"
+ },
+ {
+  "d": "2027-02-20",
+  "s": "20:00",
+  "n": "Marty Stuart and His Fabulous Superlatives",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
+ },
+ {
   "d": "2027-02-21",
   "s": "19:00",
   "n": "The Temptations",
@@ -1661,6 +2201,18 @@
   "tier": "plan",
   "note": "",
   "u": "https://www.floridatheatre.com/events/"
+ },
+ {
+  "d": "2027-02-21",
+  "s": "19:30",
+  "n": "The Man In Black: A Tribute to Johnny Cash",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.pvconcerthall.com/events"
  },
  {
   "d": "2027-02-23",
@@ -1687,6 +2239,18 @@
   "u": "https://arena.jaxevents.com/"
  },
  {
+  "d": "2027-02-25",
+  "s": "19:30",
+  "n": "Spyro Gyra",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.pvconcerthall.com/events"
+ },
+ {
   "d": "2027-02-26",
   "s": "19:00",
   "n": "The Red Clay Strays with Avery Anna",
@@ -1697,6 +2261,30 @@
   "tier": "buy",
   "note": "About 280 tickets left on one resale site (third-party count).",
   "u": "https://arena.jaxevents.com/"
+ },
+ {
+  "d": "2027-02-26",
+  "s": "19:00",
+  "n": "Tim Dillon",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "comedy",
+  "p": "Check listing",
+  "tier": "buy",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
+ },
+ {
+  "d": "2027-02-26",
+  "s": "19:30",
+  "n": "Joanne Shaw Taylor",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.pvconcerthall.com/events"
  },
  {
   "d": "2027-02-27",
@@ -1710,6 +2298,54 @@
   "tier": "plan",
   "note": "Feb 27 to 28.",
   "u": "https://www.visitjacksonville.com/events/annual/"
+ },
+ {
+  "d": "2027-02-27",
+  "s": "19:00",
+  "n": "Charlie Berens",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "comedy",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
+ },
+ {
+  "d": "2027-02-27",
+  "s": "",
+  "n": "Lucinda Williams and Her Band",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "buy",
+  "note": "Two nights, Feb 27 and 28. Check times.",
+  "u": "https://www.pvconcerthall.com/events"
+ },
+ {
+  "d": "2027-03-03",
+  "s": "19:30",
+  "n": "Terry Fator",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "comedy",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
+ },
+ {
+  "d": "2027-03-03",
+  "s": "20:00",
+  "n": "Jay Leno",
+  "v": "Jax Center for the Performing Arts",
+  "a": "jax",
+  "c": "comedy",
+  "p": "Check listing",
+  "tier": "buy",
+  "note": "Two dates.",
+  "u": "https://pac.jaxevents.com/"
  },
  {
   "d": "2027-03-05",
@@ -1749,6 +2385,18 @@
   "u": "https://pac.jaxevents.com/"
  },
  {
+  "d": "2027-03-05",
+  "s": "20:00",
+  "n": "Little River Band",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
+ },
+ {
   "d": "2027-03-06",
   "s": "19:00",
   "n": "Little Feat: The Last Farewell Tour with Old Crow Medicine Show",
@@ -1774,6 +2422,18 @@
  },
  {
   "d": "2027-03-07",
+  "s": "19:00",
+  "n": "Neil Diamond Celebration: I Am... He Said",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
+ },
+ {
+  "d": "2027-03-07",
   "s": "19:30",
   "n": "John Legend: An Evening of Songs & Stories",
   "v": "St. Augustine Amphitheatre",
@@ -1783,6 +2443,18 @@
   "tier": "plan",
   "note": "",
   "u": "https://www.theamp.com/events/detail/john-legend-2027"
+ },
+ {
+  "d": "2027-03-07",
+  "s": "19:30",
+  "n": "Suzanne Vega: Flying With Angels",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.pvconcerthall.com/events"
  },
  {
   "d": "2027-03-09",
@@ -1824,6 +2496,18 @@
  },
  {
   "d": "2027-03-13",
+  "s": "19:30",
+  "n": "Public Image Ltd.",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.pvconcerthall.com/events"
+ },
+ {
+  "d": "2027-03-13",
   "s": "20:00",
   "n": "Joe Bonamassa",
   "v": "St. Augustine Amphitheatre",
@@ -1835,15 +2519,27 @@
   "u": "https://www.theamp.com/events/detail/joe-bonamassa-2027"
  },
  {
+  "d": "2027-03-15",
+  "s": "20:00",
+  "n": "Bianca Del Rio: It Gets Bitter Tour",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "comedy",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
+ },
+ {
   "d": "2027-03-16",
   "s": "19:30",
   "n": "Rod Stewart",
   "v": "St. Augustine Amphitheatre",
   "a": "sa",
   "c": "music",
-  "p": "Sold out per venue",
-  "tier": "buy",
-  "note": "Venue site marks this show sold out.",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "Venue list no longer shows a sold-out tag. Check listing for availability.",
   "u": "https://www.theamp.com/events/detail/rod-stewart-2027"
  },
  {
@@ -1857,6 +2553,30 @@
   "tier": "plan",
   "note": "With Swapmeet.",
   "u": "https://www.theamp.com/events/detail/deathcab-2027"
+ },
+ {
+  "d": "2027-03-17",
+  "s": "19:30",
+  "n": "An Evening with Neil deGrasse Tyson",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "theater",
+  "p": "Check listing",
+  "tier": "buy",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
+ },
+ {
+  "d": "2027-03-19",
+  "s": "19:00",
+  "n": "Dusty Slay: The Neighborhood Guy Tour",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "comedy",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
  },
  {
   "d": "2027-03-19",
@@ -1878,10 +2598,58 @@
   "v": "St. Augustine Amphitheatre",
   "a": "sa",
   "c": "music",
-  "p": "Check listing",
+  "p": "Sold out per venue",
   "tier": "buy",
-  "note": "Three nights, Mar 19 to 21. Fan favorite, buy early.",
+  "note": "Three nights, Mar 19 to 21. Venue site now marks it sold out.",
   "u": "https://www.theamp.com/events/detail/widespread-panic-2027"
+ },
+ {
+  "d": "2027-03-20",
+  "s": "20:00",
+  "n": "Get The Led Out",
+  "v": "Florida Theatre",
+  "a": "jax",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.floridatheatre.com/events/"
+ },
+ {
+  "d": "2027-03-20",
+  "s": "20:00",
+  "n": "The Smithereens",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.pvconcerthall.com/events"
+ },
+ {
+  "d": "2027-03-22",
+  "s": "19:30",
+  "n": "Todd Rundgren",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.pvconcerthall.com/events"
+ },
+ {
+  "d": "2027-03-25",
+  "s": "19:00",
+  "n": "Uriah Heep",
+  "v": "Ponte Vedra Concert Hall",
+  "a": "pv",
+  "c": "music",
+  "p": "Check listing",
+  "tier": "plan",
+  "note": "",
+  "u": "https://www.pvconcerthall.com/events"
  },
  {
   "d": "2027-03-25",
